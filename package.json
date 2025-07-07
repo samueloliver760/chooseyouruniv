@@ -1,0 +1,38 @@
+{
+    "private": true,
+    "scripts": {
+        "dev": "npm run development",
+        "development": "mix",
+        "watch": "mix watch",
+        "watch-poll": "mix watch -- --watch-options-poll=1000",
+        "hot": "mix watch --hot",
+        "prod": "npm run production",
+        "production": "mix --production"
+    },
+    "devDependencies": {
+        "axios": "^0.21",
+        "jquery": "^3.7.1",
+        "laravel-mix": "^6.0.6",
+        "lodash": "^4.17.19",
+        "postcss": "^8.1.14"
+    },
+    "dependencies": {
+        "@coreui/coreui": "^5.4.0",
+        "bootstrap": "^3.4.1",
+        "bootstrap-datepicker": "^1.10.0",
+        "bootstrap-sass": "^3.4.3",
+        "bootstrap-toggle": "^2.2.2",
+        "datatables.net": "^2.3.0",
+        "datatables.net-dt": "^2.3.0",
+        "datatables.net-jqui": "^2.2.2",
+        "fa-icons": "^0.2.0",
+        "font-awesome": "^4.7.0",
+        "fullcalendar": "^6.1.17",
+        "material-icons": "^1.13.14",
+        "moment": "^2.30.1",
+        "patternfly": "^3.59.5",
+        "select2": "^4.1.0-rc.0",
+        "summernote": "^0.9.1",
+        "sweetalert2": "^11.19.1"
+    }
+}

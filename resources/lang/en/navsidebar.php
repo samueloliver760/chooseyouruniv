@@ -1,0 +1,43 @@
+<?php
+return [
+    'lang' => 'Language',
+    'logout' => 'Logout',
+    'dashboard' => 'Dashboard',
+    'masterdata' => 'Master Data',
+    'university' => 'University',
+    'category' => 'Category',
+    'score' => 'Subject Score',
+    'student' => 'Student',
+    'recommendation_system' => 'Recommendation',
+    'calculation_rs' => 'Recommendation',
+    'result_report' => 'Recommendation Result',
+    'schedule' => 'Consult Schedule',
+    'consult_note' => 'Consult Note',
+    'configuration' => 'Configuration',
+    'user' => 'User',
+    'role' => 'Role',
+    'weight_log' => 'Weight Log',
+    'teacher' => 'Teacher',
+    'schedule_availability' => 'Schedule Availability',
+    'schedule_list' => 'Consult Schedule',
+    'scheduled_consult' => 'Scheduled Consult',
+    'province' => 'Region',
+    'city' => 'City',
+    'univ_type' => 'University Type',
+    'location' => 'Location',
+    'major' => 'Major',
+    'scholarship' => 'Scholarship',
+    'univ_major' => 'University Major',
+    'univ_scholarship' => 'University Scholarship',
+    'univ_admission_path' => 'University Admission Path',
+    'admission_path' => 'Admission Path',
+    'scorereqscholarship' => 'Minimum Score Scholarship',
+    'log_awal' => 'Log Initial Filter',
+    'log_haversine' => 'Log Haversine Calculation',
+    'log_topsis' => 'Log TOPSIS Calculation',
+    'student_preference' => 'Student Preference',
+
+];
+
+
+?>
